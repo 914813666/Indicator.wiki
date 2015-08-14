@@ -1,0 +1,12 @@
+Welcome to the Indicator wiki!
+ee> ee### 
+测试测试
+测试![测试](http://www.163.com/special/0077450P/login_frame.html)
+
+图片测试 ![本地图片](file:///Users/qzp/Desktop/图片/报错/屏幕快照%202014-10-29%20上午10.41.46.png)
+
+网络图片![网络图片](http://cc.cocimg.com/bbs/attachment/postcate/topic/16/318513_189_4c21143928442461801bae5ac596c.gif)
+
+[你好](www.qq.com)
+***
+> 
